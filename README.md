@@ -24,7 +24,7 @@ We follow a **feature-branch workflow**:
 
 Example:
 ```bash
-git checkout -b feature/setup
+git checkout -b main
 
 ---
 
